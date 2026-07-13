@@ -96,7 +96,7 @@ module Fluent
 
         diff = []
         join = s - @services
-        # Need service_in first to guarantee that server exist at least one all time.
+        # Need service_in first to guarantee that a server exists at all times.
         join.each do |j|
           diff << ServiceDiscovery.service_in_msg(j)
         end

@@ -48,7 +48,7 @@ Gem::Specification.new do |gem|
     # This dependency is kept temporarily because some third-party plugins `require 'yajl'` without declaring
     # it in their own gemspec, relying on Fluentd to pull it in.
     # The version guard exists because yajl-ruby fails to build on Ruby >= 4.1.
-    # We can remove this dependency when retired to support Ruby 4.0 or below.
+    # We can remove this dependency when we retire support for Ruby 4.0 or below.
     gem.add_runtime_dependency("yajl-ruby", ["~> 1.0"])
   end
 
