@@ -27,7 +27,7 @@ New maintainers are proposed by an existing maintainer and are elected by a 2/3 
 
 Maintainers can be removed by a 2/3 majority organization vote.
 
-## Github Project Administration
+## GitHub Project Administration
 
 Maintainers will be added to the __fluent__ GitHub organization and added to the GitHub cni-maintainers team, and made a GitHub maintainer of that team.
 
@@ -35,10 +35,10 @@ After 6 months a maintainer will be made an "owner" of the GitHub organization.
 
 ## Projects
 
-The fluent organization is open to receive new sub-projects under it umbrella. To apply a project as part of the __fluent__ organization, it has to met the following criteria:
+The fluent organization is open to receive new sub-projects under its umbrella. To apply a project as part of the __fluent__ organization, it has to meet the following criteria:
 
 - Licensed under the terms of the Apache License v2.0
-- Project has been active for at least one year since it inception
+- Project has been active for at least one year since its inception
 - More than 2 contributors
 - Related to one or more scopes of Fluentd ecosystem:
   - Data collection
